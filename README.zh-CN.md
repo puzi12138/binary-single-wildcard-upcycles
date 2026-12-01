@@ -34,4 +34,4 @@ n=2^k,qquad kge2.
 - [Chen、Kitaev、Mütze 与 Sun，*On universal partial words*](https://dmtcs.episciences.org/articles/3690)
 - [Mitchell、Etzion 与 Paterson，*A method for constructing decodable de Bruijn sequences*](https://etzion.net.technion.ac.il/files/2016/02/P42.pdf)
 
-正文最初整理于[数学笔记总仓库](https://github.com/puzi12138/math-notes-e-and-grid-snakes)。
+更多课题与成果见[数学研究目录](https://github.com/puzi12138/math-research/blob/main/README.zh-CN.md)。

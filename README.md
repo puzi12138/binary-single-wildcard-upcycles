@@ -32,4 +32,4 @@ The binary classification addresses the single-wildcard, diamondicity-one case. 
 - [Chen, Kitaev, Mütze, and Sun, *On universal partial words*](https://dmtcs.episciences.org/articles/3690)
 - [Mitchell, Etzion, and Paterson, *A method for constructing decodable de Bruijn sequences*](https://etzion.net.technion.ac.il/files/2016/02/P42.pdf)
 
-The manuscript was first developed in the companion [mathematical notes repository](https://github.com/puzi12138/math-notes-e-and-grid-snakes).
+More topics and results are listed in the [mathematics research catalog](https://github.com/puzi12138/math-research).
